@@ -1,0 +1,5 @@
+1000|House favourites|On The Spot|12|0|1
+1001|After midnight|Test Maker|9|1|0
+1002|Forty questions|Limit Test|40|0|0
+1003|Listed but missing|Nobody|10|0|0
+1004|Odd <b>text</b> pack|<color=red>Markup</color> Maker|9|0|0
