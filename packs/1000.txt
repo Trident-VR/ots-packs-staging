@@ -1,0 +1,16 @@
+name=House favourites
+author=On The Spot
+mature=0
+---
+What's a tiny rule you live by that nobody else follows?
+What's the best excuse you've ever heard, and did it work?
+Which of your habits would confuse a house guest the most?
+What's the last thing you changed your mind about?
+What would you bring to a party if you could only bring one thing?
+What's a skill you fake well enough that people believe it?
+What's the most out-of-date thing you still own and use?
+Which film ending would you rewrite, and how?
+What's the strangest thing you've ever said yes to?
+What's something everyone else seems to enjoy that you just put up with?
+What's your most used word, and who would tell us?
+What would you do first with a day nobody could contact you?
