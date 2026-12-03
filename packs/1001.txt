@@ -1,0 +1,13 @@
+name=After midnight
+author=Test Maker
+mature=1
+---
+What's a message you regret sending after midnight?
+What's the boldest thing you've done to get someone's attention?
+What's the worst first kiss story you're willing to tell?
+Who was your most embarrassing crush, and what did you see in them?
+What's a flirting move you thought was smooth and wasn't?
+What's the most awkward morning after you've ever had?
+What's the least romantic thing anyone has said to you in a romantic moment?
+What's a secret you kept from a partner that turned out not to matter?
+What's the quickest you've ever changed your mind about someone?
