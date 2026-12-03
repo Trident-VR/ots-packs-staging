@@ -1,0 +1,44 @@
+name=Forty questions
+author=Limit Test
+mature=0
+---
+Staging question number 1: what would you do with 1 spare hours this week?
+Staging question number 2: what would you do with 2 spare hours this week?
+Staging question number 3: what would you do with 3 spare hours this week?
+Staging question number 4: what would you do with 4 spare hours this week?
+Staging question number 5: what would you do with 5 spare hours this week?
+Staging question number 6: what would you do with 6 spare hours this week?
+Staging question number 7: what would you do with 7 spare hours this week?
+Staging question number 8: what would you do with 8 spare hours this week?
+Staging question number 9: what would you do with 9 spare hours this week?
+Staging question number 10: what would you do with 10 spare hours this week?
+Staging question number 11: what would you do with 11 spare hours this week?
+Staging question number 12: what would you do with 12 spare hours this week?
+Staging question number 13: what would you do with 13 spare hours this week?
+Staging question number 14: what would you do with 14 spare hours this week?
+Staging question number 15: what would you do with 15 spare hours this week?
+Staging question number 16: what would you do with 16 spare hours this week?
+Staging question number 17: what would you do with 17 spare hours this week?
+Staging question number 18: what would you do with 18 spare hours this week?
+Staging question number 19: what would you do with 19 spare hours this week?
+Staging question number 20: what would you do with 20 spare hours this week?
+Staging question number 21: what would you do with 21 spare hours this week?
+Staging question number 22: what would you do with 22 spare hours this week?
+Staging question number 23: what would you do with 23 spare hours this week?
+Staging question number 24: what would you do with 24 spare hours this week?
+Staging question number 25: what would you do with 25 spare hours this week?
+Staging question number 26: what would you do with 26 spare hours this week?
+Staging question number 27: what would you do with 27 spare hours this week?
+Staging question number 28: what would you do with 28 spare hours this week?
+Staging question number 29: what would you do with 29 spare hours this week?
+Staging question number 30: what would you do with 30 spare hours this week?
+Staging question number 31: what would you do with 31 spare hours this week?
+Staging question number 32: what would you do with 32 spare hours this week?
+Staging question number 33: what would you do with 33 spare hours this week?
+Staging question number 34: what would you do with 34 spare hours this week?
+Staging question number 35: what would you do with 35 spare hours this week?
+Staging question number 36: what would you do with 36 spare hours this week?
+Staging question number 37: what would you do with 37 spare hours this week?
+Staging question number 38: what would you do with 38 spare hours this week?
+Staging question number 39: what would you do with 39 spare hours this week?
+Staging question number 40: what would you do with 40 spare hours this week?
