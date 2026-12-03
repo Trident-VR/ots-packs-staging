@@ -1,0 +1,15 @@
+name=Odd <b>text</b> pack
+author=<color=red>Markup</color> Maker
+mature=0
+---
+<size=300%>What's the biggest thing you've ever tried to carry on your own?</size>
+ok
+What's a question so long that it has to be cut off before it ends, because whoever wrote it kept going and going and going and going and going and going and going and going, long past the limit?
+
+	What's a line that started with a tab and still has to read well?
+What's the eighth thing on a list you never finished?
+What's something you would only say to a room of strangers?
+What's the best thing about a plan falling through?
+What's a sound you can imitate better than anyone here?
+What's the worst seat you've ever had for something you paid to see?
+What's a thing you kept "just in case" that finally came in useful?
